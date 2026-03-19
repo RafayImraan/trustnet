@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+server/data/runtime
+cmd
+vite
+trustnet-ai@1.0.0
